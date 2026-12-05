@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "irons_spellbooks:tyros_statue"
+    },
+    "title": {
+      "text": "Echo of Tyros, First Flamebearer"
+    },
+    "description": {
+      "text": "Defeat Echo of Tyros, First Flamebearer"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

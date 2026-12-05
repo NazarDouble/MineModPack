@@ -1,0 +1,26 @@
+# Local runtime, worlds, and editor outputs
+/.minecraft/
+/instance/
+/saves/
+/logs/
+/crash-reports/
+/libraries/
+/assets/
+/runtime/
+/versions/
+/server-resource-packs/
+/xaero/
+/downloads/
+/options.txt
+/servers.dat*
+/launcher_profiles.json
+/usercache.json
+/usernamecache.json
+**/.gradle/
+**/build/
+**/__pycache__/
+*.tmp
+
+# The release JAR for our own mod is tracked.
+mods/*.jar
+!mods/class-rules-1.0.1.jar

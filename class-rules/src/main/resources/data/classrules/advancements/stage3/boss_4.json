@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cataclysm:monstrous_eye"
+    },
+    "title": {
+      "text": "Netherite Monstrosity"
+    },
+    "description": {
+      "text": "Defeat Netherite Monstrosity"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "block_factorys_bosses:sandworm_spawn_egg"
+    },
+    "title": {
+      "text": "Sirok, the Sandworm"
+    },
+    "description": {
+      "text": "Defeat Sirok, the Sandworm"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

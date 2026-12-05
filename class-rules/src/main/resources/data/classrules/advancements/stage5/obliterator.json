@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "legendary_monsters:the_obliterator_spawn_egg"
+    },
+    "title": {
+      "text": "The Obliterator"
+    },
+    "description": {
+      "text": "Defeat The Obliterator"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

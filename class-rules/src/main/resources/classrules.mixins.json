@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.classrules.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ArmorSlotMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

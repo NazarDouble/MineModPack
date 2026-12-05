@@ -1,0 +1,26 @@
+{
+  "parent": "classrules:paths/ranged/start",
+  "display": {
+    "icon": {
+      "id": "create:andesite_alloy"
+    },
+    "title": {
+      "text": "Початок механізації"
+    },
+    "description": {
+      "text": "Май в інвентарі 4 андезитові сплави та один вал Create. Нагорода: 50 XP."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

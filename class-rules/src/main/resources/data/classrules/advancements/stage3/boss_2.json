@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:gauntlet_blackstone"
+    },
+    "title": {
+      "text": "Nether Gauntlet"
+    },
+    "description": {
+      "text": "Defeat Nether Gauntlet"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

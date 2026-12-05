@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "block_factorys_bosses:infernal_dragon_spawn_egg"
+    },
+    "title": {
+      "text": "Ashlord, the Infernal Dragon"
+    },
+    "description": {
+      "text": "Defeat Ashlord, the Infernal Dragon"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

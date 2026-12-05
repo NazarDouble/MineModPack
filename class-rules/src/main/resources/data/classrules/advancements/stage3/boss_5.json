@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "block_factorys_bosses:underworld_knight_spawn_egg"
+    },
+    "title": {
+      "text": "Helvar, the Underworld Knight"
+    },
+    "description": {
+      "text": "Defeat Helvar, the Underworld Knight"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

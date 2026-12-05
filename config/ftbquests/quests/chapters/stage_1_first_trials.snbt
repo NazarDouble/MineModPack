@@ -1,0 +1,175 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stage_1_first_trials"
+	group: ""
+	icon: {
+		id: "legendary_monsters:eye_of_many_ribs"
+	}
+	id: "73A1000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_many_ribs"
+			}
+			id: "73A1000000000002"
+			rewards: [{
+				id: "73A1000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_1"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_many_ribs"
+				}
+				id: "73A1000000000012"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000002"]
+			icon: {
+				id: "legendary_monsters:eye_of_frost"
+			}
+			id: "73A1000000000003"
+			rewards: [{
+				id: "73A1000000000021"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_2"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_frost"
+				}
+				id: "73A1000000000013"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000003"]
+			icon: {
+				id: "legendary_monsters:eye_of_moss"
+			}
+			id: "73A1000000000004"
+			rewards: [{
+				id: "73A1000000000022"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_3"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_moss"
+				}
+				id: "73A1000000000014"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000004"]
+			icon: {
+				id: "legendary_monsters:eye_of_ghost"
+			}
+			id: "73A1000000000005"
+			rewards: [{
+				id: "73A1000000000023"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_4"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_ghost"
+				}
+				id: "73A1000000000015"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000005"]
+			icon: {
+				id: "block_factorys_bosses:sandworm_spawn_egg"
+			}
+			id: "73A1000000000006"
+			rewards: [{
+				id: "73A1000000000024"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_5"
+				criterion: ""
+				icon: {
+					id: "block_factorys_bosses:sandworm_spawn_egg"
+				}
+				id: "73A1000000000016"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000006"]
+			icon: {
+				id: "block_factorys_bosses:yeti_spawn_egg"
+			}
+			id: "73A1000000000007"
+			rewards: [{
+				id: "73A1000000000025"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_6"
+				criterion: ""
+				icon: {
+					id: "block_factorys_bosses:yeti_spawn_egg"
+				}
+				id: "73A1000000000017"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A1000000000007"]
+			icon: {
+				id: "cataclysm:desert_eye"
+			}
+			id: "73A1000000000008"
+			rewards: [{
+				id: "73A1000000000026"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage1/boss_7"
+				criterion: ""
+				icon: {
+					id: "cataclysm:desert_eye"
+				}
+				id: "73A1000000000018"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}

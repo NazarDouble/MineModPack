@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "aether:valkyrie_queen_spawn_egg"
+    },
+    "title": {
+      "text": "Valkyrie Queen"
+    },
+    "description": {
+      "text": "Defeat Valkyrie Queen"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

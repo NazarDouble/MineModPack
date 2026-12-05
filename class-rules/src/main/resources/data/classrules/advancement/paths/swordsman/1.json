@@ -1,0 +1,26 @@
+{
+  "parent": "classrules:paths/swordsman/start",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "text": "Меч і щит"
+    },
+    "description": {
+      "text": "Май в інвентарі меч і щит, доступні мечнику. Нагорода: 50 XP."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

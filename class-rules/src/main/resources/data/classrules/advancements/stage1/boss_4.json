@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "legendary_monsters:eye_of_ghost"
+    },
+    "title": {
+      "text": "Possessed Paladin / Orion"
+    },
+    "description": {
+      "text": "Defeat Possessed Paladin / Orion"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

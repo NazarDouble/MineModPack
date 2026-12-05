@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "eternal_starlight:lunar_monstrosity_spawn_egg"
+    },
+    "title": {
+      "text": "Lunar Monstrosity"
+    },
+    "description": {
+      "text": "Defeat Lunar Monstrosity"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

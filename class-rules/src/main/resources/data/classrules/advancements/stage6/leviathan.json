@@ -1,0 +1,1 @@
+{"criteria":{"defeated":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"cataclysm:the_leviathan"}}}}}

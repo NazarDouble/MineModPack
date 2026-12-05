@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "block_factorys_bosses:yeti_spawn_egg"
+    },
+    "title": {
+      "text": "Skor, the Yeti"
+    },
+    "description": {
+      "text": "Defeat Skor, the Yeti"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

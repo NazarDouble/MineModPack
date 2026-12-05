@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "eternal_starlight:starlight_golem_spawn_egg"
+    },
+    "title": {
+      "text": "Starlight Golem"
+    },
+    "description": {
+      "text": "Defeat Starlight Golem"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cataclysm:flame_eye"
+    },
+    "title": {
+      "text": "Ignis"
+    },
+    "description": {
+      "text": "Defeat Ignis"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

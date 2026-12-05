@@ -1,0 +1,55 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+group = 'net.classrules'
+version = '1.0.1'
+
+base {
+    archivesName = 'class-rules'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+repositories {
+    mavenCentral()
+}
+
+neoForge {
+    version = '21.1.268'
+    runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'classrules'
+        }
+    }
+    mods {
+        classrules { sourceSet sourceSets.main }
+    }
+}
+
+def installedMods = file(providers.gradleProperty('modsDir').getOrElse('../mods'))
+
+dependencies {
+    compileOnly files(new File(installedMods, 'curios-neoforge-9.6.1+1.21.1.jar'))
+    compileOnly fileTree(installedMods) {
+        include 'ScorchedGuns-1.5.jar', 'irons_spellbooks-1.21.1-3.16.3.jar'
+        include 'spell_engine-neoforge-1.10.9+1.21.1.jar', 'spell_power-neoforge-1.6.0+1.21.1.jar'
+        include 'ftb-quests-neoforge-2101.1.39.jar', 'ftb-library-neoforge-2101.1.40.jar', 'architectury-13.0.12-neoforge.jar'
+    }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+sourceSets.test.java.srcDir 'src/policyTest/java'
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+test {
+    useJUnitPlatform()
+}

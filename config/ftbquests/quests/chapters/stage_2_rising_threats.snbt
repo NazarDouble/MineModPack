@@ -1,0 +1,107 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stage_2_rising_threats"
+	group: ""
+	icon: {
+		id: "irons_spellbooks:dead_king_phylactery"
+	}
+	id: "73A2000000000001"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["73A1000000000008"]
+			icon: {
+				id: "irons_spellbooks:wayward_compass"
+			}
+			id: "73A2000000000002"
+			rewards: [{
+				id: "73A2000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage2/boss_1"
+				criterion: ""
+				icon: {
+					id: "irons_spellbooks:wayward_compass"
+				}
+				id: "73A2000000000012"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A2000000000002"]
+			icon: {
+				id: "bosses_of_mass_destruction:void_lily"
+			}
+			id: "73A2000000000003"
+			rewards: [{
+				id: "73A2000000000021"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage2/boss_2"
+				criterion: ""
+				icon: {
+					id: "bosses_of_mass_destruction:void_lily"
+				}
+				id: "73A2000000000013"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A2000000000003"]
+			icon: {
+				id: "legendary_monsters:eye_of_air"
+			}
+			id: "73A2000000000004"
+			rewards: [{
+				id: "73A2000000000022"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage2/boss_3"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_air"
+				}
+				id: "73A2000000000014"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A2000000000004"]
+			icon: {
+				id: "block_factorys_bosses:infernal_dragon_spawn_egg"
+			}
+			id: "73A2000000000005"
+			rewards: [{
+				id: "73A2000000000023"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage2/boss_4"
+				criterion: ""
+				icon: {
+					id: "block_factorys_bosses:infernal_dragon_spawn_egg"
+				}
+				id: "73A2000000000015"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+	]
+}

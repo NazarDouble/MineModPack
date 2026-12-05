@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="classrules"
+version="1.0.1"
+displayName="Правила класів"
+description="Вибір класів, бонуси спеціаліста та правила спорядження для збірки Minecraft 1.21.1."
+
+[[dependencies.classrules]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.classrules]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config = "classrules.mixins.json"

@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "aether:slider_spawn_egg"
+    },
+    "title": {
+      "text": "Slider"
+    },
+    "description": {
+      "text": "Defeat Slider"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

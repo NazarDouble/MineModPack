@@ -1,0 +1,26 @@
+{
+  "parent": "classrules:paths/mage/start",
+  "display": {
+    "icon": {
+      "id": "irons_spellbooks:arcane_essence"
+    },
+    "title": {
+      "text": "Перші реагенти"
+    },
+    "description": {
+      "text": "Май в інвентарі 8 Arcane Essence і щонайменше одне звичайне чорнило. Нагорода: 50 XP."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

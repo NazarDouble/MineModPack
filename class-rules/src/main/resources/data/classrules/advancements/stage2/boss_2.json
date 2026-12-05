@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:void_blossom_block"
+    },
+    "title": {
+      "text": "Void Blossom"
+    },
+    "description": {
+      "text": "Defeat Void Blossom"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

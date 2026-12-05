@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cataclysm:desert_eye"
+    },
+    "title": {
+      "text": "Ancient Remnant"
+    },
+    "description": {
+      "text": "Defeat Ancient Remnant"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

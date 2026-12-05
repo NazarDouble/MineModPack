@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "irons_spellbooks:iron_spell_book"
+    },
+    "title": {
+      "text": "Шлях мага"
+    },
+    "description": {
+      "text": "Особисті завдання основного класу. Збирай магічні матеріали, розвивай спорядження й застосовуй закляття."
+    },
+    "background": "minecraft:textures/block/stone.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

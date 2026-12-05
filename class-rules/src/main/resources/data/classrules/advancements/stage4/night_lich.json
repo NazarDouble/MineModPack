@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:soul_star"
+    },
+    "title": {
+      "text": "Night Lich"
+    },
+    "description": {
+      "text": "Defeat Night Lich"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

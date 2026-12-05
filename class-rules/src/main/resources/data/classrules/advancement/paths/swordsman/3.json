@@ -1,0 +1,26 @@
+{
+  "parent": "classrules:paths/swordsman/2",
+  "display": {
+    "icon": {
+      "id": "simplyswords:runic_tablet"
+    },
+    "title": {
+      "text": "Унікальне лезо"
+    },
+    "description": {
+      "text": "Здобудь унікальну зброю Simply Swords із набору здобичі зі скринь. Нагорода: 150 XP."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 150
+  }
+}

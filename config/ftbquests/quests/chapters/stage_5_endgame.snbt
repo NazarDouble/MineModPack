@@ -1,0 +1,110 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stage_5_endgame"
+	group: ""
+	icon: {
+		id: "minecraft:dragon_head"
+	}
+	id: "73A5000000000001"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["73A400000000000C"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "73A5000000000002"
+			rewards: [{
+				id: "73A5000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				icon: {
+					id: "minecraft:ender_eye"
+				}
+				id: "73A5000000000012"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A5000000000002"]
+			icon: {
+				id: "legendary_monsters:eye_of_chorus"
+			}
+			id: "73A5000000000003"
+			rewards: [{
+				id: "73A5000000000021"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage5/chorusent"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_chorus"
+				}
+				id: "73A5000000000013"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73A5000000000002"]
+			icon: {
+				id: "bosses_of_mass_destruction:obsidilith_rune"
+			}
+			id: "73A5000000000004"
+			rewards: [{
+				id: "73A5000000000022"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage5/obsidilith"
+				criterion: ""
+				icon: {
+					id: "bosses_of_mass_destruction:obsidilith_rune"
+				}
+				id: "73A5000000000014"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"73A5000000000003"
+				"73A5000000000004"
+			]
+			icon: {
+				id: "legendary_monsters:eye_of_annihilation"
+			}
+			id: "73A5000000000005"
+			rewards: [{
+				id: "73A5000000000023"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage5/obliterator"
+				criterion: ""
+				icon: {
+					id: "legendary_monsters:eye_of_annihilation"
+				}
+				id: "73A5000000000015"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

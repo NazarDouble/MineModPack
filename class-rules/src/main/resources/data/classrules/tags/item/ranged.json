@@ -1,0 +1,713 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersive_armors:steampunk_boots",
+      "required": false
+    },
+    {
+      "id": "immersive_armors:steampunk_chestplate",
+      "required": false
+    },
+    {
+      "id": "immersive_armors:steampunk_helmet",
+      "required": false
+    },
+    {
+      "id": "immersive_armors:steampunk_leggings",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:autoloader_crossbow",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "scguns:adrien_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:adrien_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:adrien_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:anthralite_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:anthralite_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:anthralite_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:anthralite_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:anthralite_respirator",
+      "required": false
+    },
+    {
+      "id": "scguns:arc_worker",
+      "required": false
+    },
+    {
+      "id": "scguns:astella",
+      "required": false
+    },
+    {
+      "id": "scguns:auvtomag",
+      "required": false
+    },
+    {
+      "id": "scguns:basker",
+      "required": false
+    },
+    {
+      "id": "scguns:big_bore",
+      "required": false
+    },
+    {
+      "id": "scguns:birdfeeder",
+      "required": false
+    },
+    {
+      "id": "scguns:blasphemy",
+      "required": false
+    },
+    {
+      "id": "scguns:blooper",
+      "required": false
+    },
+    {
+      "id": "scguns:blunderbuss",
+      "required": false
+    },
+    {
+      "id": "scguns:bomb_lance",
+      "required": false
+    },
+    {
+      "id": "scguns:boomstick",
+      "required": false
+    },
+    {
+      "id": "scguns:brawler",
+      "required": false
+    },
+    {
+      "id": "scguns:bruiser",
+      "required": false
+    },
+    {
+      "id": "scguns:callwell",
+      "required": false
+    },
+    {
+      "id": "scguns:callwell_conversion",
+      "required": false
+    },
+    {
+      "id": "scguns:callwell_terminal",
+      "required": false
+    },
+    {
+      "id": "scguns:carapice",
+      "required": false
+    },
+    {
+      "id": "scguns:cog_knight_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:cog_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:cog_knight_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:cog_knight_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:cogloader",
+      "required": false
+    },
+    {
+      "id": "scguns:combat_shotgun",
+      "required": false
+    },
+    {
+      "id": "scguns:cr4k_mining_laser",
+      "required": false
+    },
+    {
+      "id": "scguns:crusader",
+      "required": false
+    },
+    {
+      "id": "scguns:cyclone",
+      "required": false
+    },
+    {
+      "id": "scguns:dark_matter",
+      "required": false
+    },
+    {
+      "id": "scguns:defender_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:diamond_steel_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:diamond_steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:diamond_steel_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:diamond_steel_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:doublet",
+      "required": false
+    },
+    {
+      "id": "scguns:dozier_rl",
+      "required": false
+    },
+    {
+      "id": "scguns:drill",
+      "required": false
+    },
+    {
+      "id": "scguns:drill_conversion",
+      "required": false
+    },
+    {
+      "id": "scguns:earths_corpse",
+      "required": false
+    },
+    {
+      "id": "scguns:echoes_2",
+      "required": false
+    },
+    {
+      "id": "scguns:exo_suit_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:exo_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:exo_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:exo_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:fencer_carabine",
+      "required": false
+    },
+    {
+      "id": "scguns:fencer_thumper",
+      "required": false
+    },
+    {
+      "id": "scguns:flayed_god",
+      "required": false
+    },
+    {
+      "id": "scguns:flintlock_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:floundergat",
+      "required": false
+    },
+    {
+      "id": "scguns:forlorn_hope",
+      "required": false
+    },
+    {
+      "id": "scguns:freyr",
+      "required": false
+    },
+    {
+      "id": "scguns:gale",
+      "required": false
+    },
+    {
+      "id": "scguns:gattaler",
+      "required": false
+    },
+    {
+      "id": "scguns:gauss_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:grandle",
+      "required": false
+    },
+    {
+      "id": "scguns:grandle_og",
+      "required": false
+    },
+    {
+      "id": "scguns:greaser_smg",
+      "required": false
+    },
+    {
+      "id": "scguns:gyrojet_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:hammer_gl",
+      "required": false
+    },
+    {
+      "id": "scguns:handcannon",
+      "required": false
+    },
+    {
+      "id": "scguns:homemaker",
+      "required": false
+    },
+    {
+      "id": "scguns:howler",
+      "required": false
+    },
+    {
+      "id": "scguns:howler_conversion",
+      "required": false
+    },
+    {
+      "id": "scguns:hullbreaker",
+      "required": false
+    },
+    {
+      "id": "scguns:hyperbaria",
+      "required": false
+    },
+    {
+      "id": "scguns:inertial",
+      "required": false
+    },
+    {
+      "id": "scguns:inquisitor",
+      "required": false
+    },
+    {
+      "id": "scguns:iron_javelin",
+      "required": false
+    },
+    {
+      "id": "scguns:iron_spear",
+      "required": false
+    },
+    {
+      "id": "scguns:jackhammer",
+      "required": false
+    },
+    {
+      "id": "scguns:jr_wristbreaker",
+      "required": false
+    },
+    {
+      "id": "scguns:kalaskah",
+      "required": false
+    },
+    {
+      "id": "scguns:killer_23",
+      "required": false
+    },
+    {
+      "id": "scguns:kiln_gun",
+      "required": false
+    },
+    {
+      "id": "scguns:krauser",
+      "required": false
+    },
+    {
+      "id": "scguns:laser_musket",
+      "required": false
+    },
+    {
+      "id": "scguns:libertas",
+      "required": false
+    },
+    {
+      "id": "scguns:llr_director",
+      "required": false
+    },
+    {
+      "id": "scguns:lockewood",
+      "required": false
+    },
+    {
+      "id": "scguns:locust",
+      "required": false
+    },
+    {
+      "id": "scguns:lone_wonder",
+      "required": false
+    },
+    {
+      "id": "scguns:longarm",
+      "required": false
+    },
+    {
+      "id": "scguns:m22_waltz",
+      "required": false
+    },
+    {
+      "id": "scguns:m3_carabine",
+      "required": false
+    },
+    {
+      "id": "scguns:m3_marksman",
+      "required": false
+    },
+    {
+      "id": "scguns:mak_mkii",
+      "required": false
+    },
+    {
+      "id": "scguns:makeshift_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:mangalitsa",
+      "required": false
+    },
+    {
+      "id": "scguns:marlin",
+      "required": false
+    },
+    {
+      "id": "scguns:mas_55",
+      "required": false
+    },
+    {
+      "id": "scguns:mas_peddler",
+      "required": false
+    },
+    {
+      "id": "scguns:micina",
+      "required": false
+    },
+    {
+      "id": "scguns:minksy",
+      "required": false
+    },
+    {
+      "id": "scguns:mk43_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:mokova",
+      "required": false
+    },
+    {
+      "id": "scguns:musket",
+      "required": false
+    },
+    {
+      "id": "scguns:nailer",
+      "required": false
+    },
+    {
+      "id": "scguns:nervepinch",
+      "required": false
+    },
+    {
+      "id": "scguns:netherite_respirator",
+      "required": false
+    },
+    {
+      "id": "scguns:newborn_cyst",
+      "required": false
+    },
+    {
+      "id": "scguns:niami",
+      "required": false
+    },
+    {
+      "id": "scguns:osgood_50",
+      "required": false
+    },
+    {
+      "id": "scguns:pax",
+      "required": false
+    },
+    {
+      "id": "scguns:plasgun",
+      "required": false
+    },
+    {
+      "id": "scguns:plasmabuss",
+      "required": false
+    },
+    {
+      "id": "scguns:prima_materia",
+      "required": false
+    },
+    {
+      "id": "scguns:prush_gun",
+      "required": false
+    },
+    {
+      "id": "scguns:pulsar",
+      "required": false
+    },
+    {
+      "id": "scguns:pyroclastic_flow",
+      "required": false
+    },
+    {
+      "id": "scguns:railworker",
+      "required": false
+    },
+    {
+      "id": "scguns:rat_king_and_queen",
+      "required": false
+    },
+    {
+      "id": "scguns:raygun",
+      "required": false
+    },
+    {
+      "id": "scguns:red_raydar",
+      "required": false
+    },
+    {
+      "id": "scguns:redcoat_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:repeating_musket",
+      "required": false
+    },
+    {
+      "id": "scguns:rg_jigsaw",
+      "required": false
+    },
+    {
+      "id": "scguns:ribs_glory",
+      "required": false
+    },
+    {
+      "id": "scguns:rocket_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:rusty_gnat",
+      "required": false
+    },
+    {
+      "id": "scguns:saketini",
+      "required": false
+    },
+    {
+      "id": "scguns:saketini_ironport",
+      "required": false
+    },
+    {
+      "id": "scguns:scrap_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:scrap_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:scrap_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:scrap_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:scrapper",
+      "required": false
+    },
+    {
+      "id": "scguns:scratches",
+      "required": false
+    },
+    {
+      "id": "scguns:sculk_resonator",
+      "required": false
+    },
+    {
+      "id": "scguns:sequoia",
+      "required": false
+    },
+    {
+      "id": "scguns:shard_culler",
+      "required": false
+    },
+    {
+      "id": "scguns:shellurker",
+      "required": false
+    },
+    {
+      "id": "scguns:soul_drummer",
+      "required": false
+    },
+    {
+      "id": "scguns:spirulida",
+      "required": false
+    },
+    {
+      "id": "scguns:spitfire",
+      "required": false
+    },
+    {
+      "id": "scguns:sterilizer",
+      "required": false
+    },
+    {
+      "id": "scguns:stigg",
+      "required": false
+    },
+    {
+      "id": "scguns:stiletto",
+      "required": false
+    },
+    {
+      "id": "scguns:super_shotgun",
+      "required": false
+    },
+    {
+      "id": "scguns:terra_incognita",
+      "required": false
+    },
+    {
+      "id": "scguns:teslock_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:thunderhead",
+      "required": false
+    },
+    {
+      "id": "scguns:tl_runner",
+      "required": false
+    },
+    {
+      "id": "scguns:treated_brass_boots",
+      "required": false
+    },
+    {
+      "id": "scguns:treated_brass_chestplate",
+      "required": false
+    },
+    {
+      "id": "scguns:treated_brass_helmet",
+      "required": false
+    },
+    {
+      "id": "scguns:treated_brass_leggings",
+      "required": false
+    },
+    {
+      "id": "scguns:trenchur",
+      "required": false
+    },
+    {
+      "id": "scguns:triquetra",
+      "required": false
+    },
+    {
+      "id": "scguns:trotters",
+      "required": false
+    },
+    {
+      "id": "scguns:truant",
+      "required": false
+    },
+    {
+      "id": "scguns:turnpike",
+      "required": false
+    },
+    {
+      "id": "scguns:ultra_knight_hawk",
+      "required": false
+    },
+    {
+      "id": "scguns:umax_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:uppercut",
+      "required": false
+    },
+    {
+      "id": "scguns:valora",
+      "required": false
+    },
+    {
+      "id": "scguns:venturi",
+      "required": false
+    },
+    {
+      "id": "scguns:vulcanic_repeater",
+      "required": false
+    },
+    {
+      "id": "scguns:waltz_conversion",
+      "required": false
+    },
+    {
+      "id": "scguns:weevil",
+      "required": false
+    },
+    {
+      "id": "scguns:whispers",
+      "required": false
+    },
+    {
+      "id": "scguns:whistler",
+      "required": false
+    },
+    {
+      "id": "scguns:whizzbanger",
+      "required": false
+    },
+    {
+      "id": "scguns:winnie",
+      "required": false
+    },
+    {
+      "id": "scguns:winnie_millend",
+      "required": false
+    },
+    {
+      "id": "scguns:zilk_45",
+      "required": false
+    }
+  ]
+}

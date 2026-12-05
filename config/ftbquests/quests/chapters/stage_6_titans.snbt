@@ -1,0 +1,107 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stage_6_titans"
+	group: ""
+	icon: {
+		id: "cataclysm:essence_of_the_storm"
+	}
+	id: "73A6000000000001"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["73A5000000000005"]
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			id: "73A6000000000002"
+			rewards: [{
+				id: "73A6000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage6/scylla"
+				criterion: ""
+				icon: {
+					id: "cataclysm:storm_eye"
+				}
+				id: "73A6000000000012"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A6000000000002"]
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			id: "73A6000000000003"
+			rewards: [{
+				id: "73A6000000000021"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage6/maledictus"
+				criterion: ""
+				icon: {
+					id: "cataclysm:cursed_eye"
+				}
+				id: "73A6000000000013"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A6000000000003"]
+			icon: {
+				id: "block_factorys_bosses:kraken_spawn_egg"
+			}
+			id: "73A6000000000004"
+			rewards: [{
+				id: "73A6000000000022"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage6/nerakyss"
+				criterion: ""
+				icon: {
+					id: "block_factorys_bosses:kraken_spawn_egg"
+				}
+				id: "73A6000000000014"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73A6000000000004"]
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			id: "73A6000000000005"
+			rewards: [{
+				id: "73A6000000000023"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "classrules:stage6/leviathan"
+				criterion: ""
+				icon: {
+					id: "cataclysm:abyss_eye"
+				}
+				id: "73A6000000000015"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

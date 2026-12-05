@@ -1,0 +1,26 @@
+{
+  "parent": "classrules:paths/swordsman/1",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_chestplate"
+    },
+    "title": {
+      "text": "Важкий захист"
+    },
+    "description": {
+      "text": "Здобудь алмазний, незеритовий або паладинський нагрудник. Підійде також нагрудник хрестоносця. Нагорода: 100 XP."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

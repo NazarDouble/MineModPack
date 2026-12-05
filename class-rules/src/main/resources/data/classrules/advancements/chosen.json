@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "class_chosen": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

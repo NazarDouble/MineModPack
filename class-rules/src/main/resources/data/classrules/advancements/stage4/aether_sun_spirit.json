@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "aether:sun_spirit_spawn_egg"
+    },
+    "title": {
+      "text": "Sun Spirit"
+    },
+    "description": {
+      "text": "Defeat Sun Spirit"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "irons_spellbooks:dead_king_phylactery"
+    },
+    "title": {
+      "text": "Dead King"
+    },
+    "description": {
+      "text": "Defeat Dead King"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

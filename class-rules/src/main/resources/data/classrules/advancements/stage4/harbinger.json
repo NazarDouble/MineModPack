@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "cataclysm:mech_eye"
+    },
+    "title": {
+      "text": "The Harbinger"
+    },
+    "description": {
+      "text": "Defeat The Harbinger"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

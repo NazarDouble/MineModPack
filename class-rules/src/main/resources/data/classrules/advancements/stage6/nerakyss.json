@@ -1,0 +1,1 @@
+{"criteria":{"defeated":{"trigger":"minecraft:player_killed_entity","conditions":{"entity":{"type":"block_factorys_bosses:kraken"}}}}}

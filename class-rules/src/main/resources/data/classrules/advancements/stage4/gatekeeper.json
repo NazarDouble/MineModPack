@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "eternal_starlight:the_gatekeeper_spawn_egg"
+    },
+    "title": {
+      "text": "The Gatekeeper — Eternal Starlight"
+    },
+    "description": {
+      "text": "Defeat The Gatekeeper — Eternal Starlight"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}

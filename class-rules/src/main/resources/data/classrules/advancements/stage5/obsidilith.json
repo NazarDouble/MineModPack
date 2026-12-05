@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "defeated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:obsidilith_rune"
+    },
+    "title": {
+      "text": "Obsidilith"
+    },
+    "description": {
+      "text": "Defeat Obsidilith"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  }
+}
