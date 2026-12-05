@@ -1,0 +1,527 @@
+{
+  default_hide_dependency_lines: false
+  filename: "ranged_create_tech"
+  group: ""
+  icon: { id: "scguns:gun_bench" }
+  id: "73C1000000000001"
+  order_index: 8
+  quests: [
+    {
+      id: "73C1000000000101"
+      dependencies: ["6C83A59EF1D70002"]
+      icon: { id: "create:andesite_alloy" }
+      x: 0.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000201"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_andesite"
+        criterion: ""
+        icon: { id: "create:andesite_alloy" }
+      }]
+      rewards: [
+        {id: "73C1000000000301", autoclaim: "disabled", team_reward: false, type: "xp", xp: 50 }
+        {id: "73C1000000000401", autoclaim: "disabled", team_reward: false, type: "item", count: 1, item: { id: "create:goggles" } }
+      ]
+    }
+    {
+      id: "73C1000000000102"
+      dependencies: ["73C1000000000101"]
+      icon: { id: "create:water_wheel" }
+      x: 2.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000202"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_water_wheel"
+        criterion: ""
+        icon: { id: "create:water_wheel" }
+      }]
+      rewards: [
+        {id: "73C1000000000302", autoclaim: "disabled", team_reward: false, type: "xp", xp: 50 }
+      ]
+    }
+    {
+      id: "73C1000000000103"
+      dependencies: ["73C1000000000102"]
+      icon: { id: "create:mechanical_press" }
+      x: 4.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000203"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_press"
+        criterion: ""
+        icon: { id: "create:mechanical_press" }
+      }]
+      rewards: [
+        {id: "73C1000000000303", autoclaim: "disabled", team_reward: false, type: "xp", xp: 80 }
+        {id: "73C1000000000403", autoclaim: "disabled", team_reward: false, type: "item", count: 16, item: { id: "create:andesite_alloy" } }
+      ]
+    }
+    {
+      id: "73C1000000000104"
+      dependencies: ["73C1000000000103"]
+      icon: { id: "create:mechanical_mixer" }
+      x: 6.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000204"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_mixer"
+        criterion: ""
+        icon: { id: "create:mechanical_mixer" }
+      }]
+      rewards: [
+        {id: "73C1000000000304", autoclaim: "disabled", team_reward: false, type: "xp", xp: 80 }
+      ]
+    }
+    {
+      id: "73C1000000000105"
+      dependencies: ["73C1000000000104"]
+      icon: { id: "create:brass_ingot" }
+      x: 8.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000205"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_brass"
+        criterion: ""
+        icon: { id: "create:brass_ingot" }
+      }]
+      rewards: [
+        {id: "73C1000000000305", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C1000000000106"
+      dependencies: ["73C1000000000105"]
+      icon: { id: "create:precision_mechanism" }
+      x: 10.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000206"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_precision"
+        criterion: ""
+        icon: { id: "create:precision_mechanism" }
+      }]
+      rewards: [
+        {id: "73C1000000000306", autoclaim: "disabled", team_reward: false, type: "xp", xp: 150 }
+      ]
+    }
+    {
+      id: "73C1000000000107"
+      dependencies: ["73C1000000000106"]
+      icon: { id: "create:steam_engine" }
+      x: 12.0d
+      y: 0.0d
+      tasks: [{
+        id: "73C1000000000207"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/create_steam"
+        criterion: ""
+        icon: { id: "create:steam_engine" }
+      }]
+      rewards: [
+        {id: "73C1000000000307", autoclaim: "disabled", team_reward: false, type: "xp", xp: 150 }
+      ]
+    }
+    {
+      id: "73C1000000000108"
+      dependencies: ["73C1000000000101"]
+      icon: { id: "scguns:gun_bench" }
+      x: 2.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C1000000000208"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_bench"
+        criterion: ""
+        icon: { id: "scguns:gun_bench" }
+      }]
+      rewards: [
+        {id: "73C1000000000308", autoclaim: "disabled", team_reward: false, type: "xp", xp: 50 }
+      ]
+    }
+    {
+      id: "73C1000000000109"
+      dependencies: ["73C1000000000108"]
+      icon: { id: "scguns:flintlock_pistol" }
+      x: 4.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C1000000000209"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_flintlock"
+        criterion: ""
+        icon: { id: "scguns:flintlock_pistol" }
+      }]
+      rewards: [
+        {id: "73C1000000000309", autoclaim: "disabled", team_reward: false, type: "xp", xp: 80 }
+        {id: "73C1000000000409", autoclaim: "disabled", team_reward: false, type: "item", count: 16, item: { id: "scguns:powder_and_ball" } }
+      ]
+    }
+    {
+      id: "73C100000000010A"
+      dependencies: ["73C1000000000108", "73C1000000000103"]
+      icon: { id: "scguns:gun_parts" }
+      x: 6.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C100000000020A"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_parts"
+        criterion: ""
+        icon: { id: "scguns:gun_parts" }
+      }]
+      rewards: [
+        {id: "73C100000000030A", autoclaim: "disabled", team_reward: false, type: "xp", xp: 80 }
+      ]
+    }
+    {
+      id: "73C100000000010B"
+      dependencies: ["73C100000000010A"]
+      icon: { id: "scguns:standard_copper_round" }
+      x: 8.0d
+      y: 3.0d
+      tasks: [{
+        id: "73C100000000020B"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_ammo"
+        criterion: ""
+        icon: { id: "scguns:standard_copper_round" }
+      }]
+      rewards: [
+        {id: "73C100000000030B", autoclaim: "disabled", team_reward: false, type: "xp", xp: 80 }
+      ]
+    }
+    {
+      id: "73C100000000010C"
+      dependencies: ["73C100000000010A"]
+      icon: { id: "scguns:makeshift_rifle" }
+      x: 8.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C100000000020C"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_copper"
+        criterion: ""
+        icon: { id: "scguns:makeshift_rifle" }
+      }]
+      rewards: [
+        {id: "73C100000000030C", autoclaim: "disabled", team_reward: false, type: "xp", xp: 120 }
+        {id: "73C100000000040C", autoclaim: "disabled", team_reward: false, type: "item", count: 32, item: { id: "scguns:standard_copper_round" } }
+      ]
+    }
+    {
+      id: "73C100000000010D"
+      dependencies: ["73C100000000010C"]
+      icon: { id: "scguns:defender_pistol" }
+      x: 10.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C100000000020D"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_iron"
+        criterion: ""
+        icon: { id: "scguns:defender_pistol" }
+      }]
+      rewards: [
+        {id: "73C100000000030D", autoclaim: "disabled", team_reward: false, type: "xp", xp: 150 }
+        {id: "73C100000000040D", autoclaim: "disabled", team_reward: false, type: "item", count: 24, item: { id: "scguns:compact_advanced_round" } }
+      ]
+    }
+    {
+      id: "73C100000000010E"
+      dependencies: ["73C100000000010D", "73C1000000000106"]
+      icon: { id: "scguns:heavy_gun_parts" }
+      x: 12.0d
+      y: 2.0d
+      tasks: [{
+        id: "73C100000000020E"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/guns_heavy_parts"
+        criterion: ""
+        icon: { id: "scguns:heavy_gun_parts" }
+      }]
+      rewards: [
+        {id: "73C100000000030E", autoclaim: "disabled", team_reward: false, type: "xp", xp: 200 }
+      ]
+    }
+    {
+      id: "73C100000000010F"
+      dependencies: ["73C1000000000103"]
+      icon: { id: "createaddition:copper_spool" }
+      x: 4.0d
+      y: -2.0d
+      tasks: [{
+        id: "73C100000000020F"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/ca_spool"
+        criterion: ""
+        icon: { id: "createaddition:copper_spool" }
+      }]
+      rewards: [
+        {id: "73C100000000030F", autoclaim: "disabled", team_reward: false, type: "xp", xp: 50 }
+      ]
+    }
+    {
+      id: "73C1000000000110"
+      dependencies: ["73C100000000010F", "73C1000000000105"]
+      icon: { id: "createaddition:alternator" }
+      x: 8.0d
+      y: -2.0d
+      tasks: [{
+        id: "73C1000000000210"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/ca_alternator"
+        criterion: ""
+        icon: { id: "createaddition:alternator" }
+      }]
+      rewards: [
+        {id: "73C1000000000310", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C1000000000111"
+      dependencies: ["73C1000000000110"]
+      icon: { id: "createaddition:electric_motor" }
+      x: 10.0d
+      y: -2.0d
+      tasks: [{
+        id: "73C1000000000211"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/ca_motor"
+        criterion: ""
+        icon: { id: "createaddition:electric_motor" }
+      }]
+      rewards: [
+        {id: "73C1000000000311", autoclaim: "disabled", team_reward: false, type: "xp", xp: 120 }
+      ]
+    }
+    {
+      id: "73C1000000000112"
+      dependencies: ["73C1000000000111"]
+      icon: { id: "createaddition:tesla_coil" }
+      x: 12.0d
+      y: -2.0d
+      tasks: [{
+        id: "73C1000000000212"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/ca_tesla"
+        criterion: ""
+        icon: { id: "createaddition:tesla_coil" }
+      }]
+      rewards: [
+        {id: "73C1000000000312", autoclaim: "disabled", team_reward: false, type: "xp", xp: 150 }
+      ]
+    }
+    {
+      id: "73C1000000000113"
+      dependencies: ["73C1000000000104"]
+      icon: { id: "createbigcannons:cast_iron_ingot" }
+      x: 6.0d
+      y: 4.0d
+      tasks: [{
+        id: "73C1000000000213"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_cast_iron"
+        criterion: ""
+        icon: { id: "createbigcannons:cast_iron_ingot" }
+      }]
+      rewards: [
+        {id: "73C1000000000313", autoclaim: "disabled", team_reward: false, type: "xp", xp: 60 }
+      ]
+    }
+    {
+      id: "73C1000000000114"
+      dependencies: ["73C1000000000113"]
+      icon: { id: "createbigcannons:cannon_mount" }
+      x: 8.0d
+      y: 4.0d
+      tasks: [{
+        id: "73C1000000000214"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_mount"
+        criterion: ""
+        icon: { id: "createbigcannons:cannon_mount" }
+      }]
+      rewards: [
+        {id: "73C1000000000314", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C1000000000115"
+      dependencies: ["73C1000000000114"]
+      icon: { id: "createbigcannons:powder_charge" }
+      x: 10.0d
+      y: 4.0d
+      tasks: [{
+        id: "73C1000000000215"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_charge"
+        criterion: ""
+        icon: { id: "createbigcannons:powder_charge" }
+      }]
+      rewards: [
+        {id: "73C1000000000315", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C1000000000116"
+      dependencies: ["73C1000000000115"]
+      icon: { id: "createbigcannons:solid_shot" }
+      x: 12.0d
+      y: 4.0d
+      tasks: [{
+        id: "73C1000000000216"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_shot"
+        criterion: ""
+        icon: { id: "createbigcannons:solid_shot" }
+      }]
+      rewards: [
+        {id: "73C1000000000316", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+        {id: "73C1000000000416", autoclaim: "disabled", team_reward: false, type: "item", count: 8, item: { id: "createbigcannons:packed_gunpowder" } }
+      ]
+    }
+    {
+      id: "73C1000000000117"
+      dependencies: ["73C1000000000114"]
+      icon: { id: "createbigcannons:cannon_drill" }
+      x: 10.0d
+      y: 5.0d
+      tasks: [{
+        id: "73C1000000000217"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_drill"
+        criterion: ""
+        icon: { id: "createbigcannons:cannon_drill" }
+      }]
+      rewards: [
+        {id: "73C1000000000317", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C1000000000118"
+      dependencies: ["73C1000000000117", "73C1000000000107"]
+      icon: { id: "createbigcannons:steel_ingot" }
+      x: 12.0d
+      y: 5.0d
+      tasks: [{
+        id: "73C1000000000218"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/cbc_steel"
+        criterion: ""
+        icon: { id: "createbigcannons:steel_ingot" }
+      }]
+      rewards: [
+        {id: "73C1000000000318", autoclaim: "disabled", team_reward: false, type: "xp", xp: 200 }
+      ]
+    }
+    {
+      id: "73C1000000000119"
+      dependencies: ["73C1000000000105"]
+      icon: { id: "simulated:physics_assembler" }
+      x: 8.0d
+      y: -4.0d
+      tasks: [{
+        id: "73C1000000000219"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_assembler"
+        criterion: ""
+        icon: { id: "simulated:physics_assembler" }
+      }]
+      rewards: [
+        {id: "73C1000000000319", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C100000000011A"
+      dependencies: ["73C1000000000119"]
+      icon: { id: "aeronautics:propeller_bearing" }
+      x: 10.0d
+      y: -4.0d
+      tasks: [{
+        id: "73C100000000021A"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_propeller"
+        criterion: ""
+        icon: { id: "aeronautics:propeller_bearing" }
+      }]
+      rewards: [
+        {id: "73C100000000031A", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+        {id: "73C100000000041A", autoclaim: "disabled", team_reward: false, type: "item", count: 1, item: { id: "aeronautics:wooden_propeller" } }
+      ]
+    }
+    {
+      id: "73C100000000011B"
+      dependencies: ["73C1000000000119"]
+      icon: { id: "aeronautics:white_envelope" }
+      x: 10.0d
+      y: -5.0d
+      tasks: [{
+        id: "73C100000000021B"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_envelope"
+        criterion: ""
+        icon: { id: "aeronautics:white_envelope" }
+      }]
+      rewards: [
+        {id: "73C100000000031B", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C100000000011C"
+      dependencies: ["73C100000000011B"]
+      icon: { id: "aeronautics:adjustable_burner" }
+      x: 12.0d
+      y: -5.0d
+      tasks: [{
+        id: "73C100000000021C"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_burner"
+        criterion: ""
+        icon: { id: "aeronautics:adjustable_burner" }
+      }]
+      rewards: [
+        {id: "73C100000000031C", autoclaim: "disabled", team_reward: false, type: "xp", xp: 100 }
+      ]
+    }
+    {
+      id: "73C100000000011D"
+      dependencies: ["73C100000000011A"]
+      icon: { id: "simulated:steering_wheel" }
+      x: 12.0d
+      y: -4.0d
+      tasks: [{
+        id: "73C100000000021D"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_wheel"
+        criterion: ""
+        icon: { id: "simulated:steering_wheel" }
+      }]
+      rewards: [
+        {id: "73C100000000031D", autoclaim: "disabled", team_reward: false, type: "xp", xp: 150 }
+      ]
+    }
+    {
+      id: "73C100000000011E"
+      dependencies: ["73C100000000011D", "73C1000000000106"]
+      icon: { id: "aeronautics:levitite_blend_bucket" }
+      x: 14.0d
+      y: -4.0d
+      tasks: [{
+        id: "73C100000000021E"
+        type: "advancement"
+        advancement: "classrules:ranged_tech/aero_levitite"
+        criterion: ""
+        icon: { id: "aeronautics:levitite_blend_bucket" }
+      }]
+      rewards: [
+        {id: "73C100000000031E", autoclaim: "disabled", team_reward: false, type: "xp", xp: 200 }
+      ]
+    }
+  ]
+}

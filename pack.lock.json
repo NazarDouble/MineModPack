@@ -114,11 +114,11 @@
       ]
     },
     {
-      "filename": "class-rules-1.0.1.jar",
-      "size": 85450,
-      "sha1": "bb9fb02e7b77eff69a1fa6a10f75690ca83aff25",
-      "sha512": "83cc60e6486786d9caaa7b94d0fc41dce21fded60b53c5e474adc319bb9c1c176897b4d14c02176948f9db69ff901d4b61e90f995f13b95e1747a9e83acfc719",
-      "local": "mods/class-rules-1.0.1.jar"
+      "filename": "class-rules-1.1.0.jar",
+      "size": 96689,
+      "sha1": "20ab89d4540a3382e7acc1189bb903f31f49edd5",
+      "sha512": "6d9222899d62f9f97b719daaec97d722f6596d229fc384ddebf92288075e765d485f1364ca8a74f172779ffe1b47fdf09d19c9f9cb0604ef10ca397e16b74233",
+      "local": "mods/class-rules-1.1.0.jar"
     },
     {
       "filename": "cloth-config-15.0.140-neoforge.jar",

@@ -23,4 +23,4 @@
 
 # The release JAR for our own mod is tracked.
 mods/*.jar
-!mods/class-rules-1.0.1.jar
+!mods/class-rules-1.1.0.jar
