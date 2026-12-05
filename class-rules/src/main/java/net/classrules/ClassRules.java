@@ -59,6 +59,7 @@ public final class ClassRules {
         BossProgression.register(modBus, NeoForge.EVENT_BUS);
         ChestLootCondition.register(modBus);
         modBus.addListener(ClassPackets::register);
+        modBus.addListener(QuestOnlyItems::registerPack);
         IEventBus game = NeoForge.EVENT_BUS;
         game.addListener(this::login);
         game.addListener(this::respawn);
