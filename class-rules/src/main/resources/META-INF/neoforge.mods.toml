@@ -4,7 +4,7 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="classrules"
-version="1.0.1"
+version="1.1.0"
 displayName="Правила класів"
 description="Вибір класів, бонуси спеціаліста та правила спорядження для збірки Minecraft 1.21.1."
 

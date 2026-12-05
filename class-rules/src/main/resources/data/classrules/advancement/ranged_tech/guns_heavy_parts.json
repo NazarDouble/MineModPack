@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "collected": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

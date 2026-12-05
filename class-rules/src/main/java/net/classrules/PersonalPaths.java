@@ -29,7 +29,7 @@ final class PersonalPaths {
         };
         if (path == null) return;
         award(player, path, "start");
-        if (path.equals("mage")) MageQuestProgress.tick(player);
+        ClassQuestLines.tick(player);
 
         if (!done(player, path, "1")) {
             boolean matches = switch (path) {
