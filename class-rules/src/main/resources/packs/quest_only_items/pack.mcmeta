@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "MineModPack: items obtainable through quests",
+    "pack_format": 48
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "explorerscompass",
+        "path": "^recipe/(repair_)?explorers_compass\\.json$"
+      }
+    ]
+  }
+}
